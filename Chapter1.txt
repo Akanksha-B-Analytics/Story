@@ -1,0 +1,2 @@
+hello my name is akanksha 
+and this is my first time using vs code and git bash to open the txt.file
